@@ -46,10 +46,8 @@ student-score-predictor/
 │   ├── student_score_pipeline.joblib                   # Pipeline + schema + metrics bundle
 │   └── linear_regression_model.pkl                     # Standalone serialized pipeline
 └── Screenshots/
-    ├── feature_distributions.png
     ├── categorical_impact.png
     ├── correlation_heatmap.png
-    ├── scatter_plot.png
     ├── feature_coefficients.png
     └── regression_diagnostics.png
 ```
