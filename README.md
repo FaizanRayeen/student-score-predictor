@@ -54,20 +54,4 @@ student-score-predictor/
 
 ---
 
-## Run Locally
 
-```bash
-git clone https://github.com/FaizanRayeen/student-score-predictor.git
-cd student-score-predictor
-pip install -r requirements.txt
-streamlit run app.py
-```
-
----
-
-## Deploy on Streamlit Community Cloud
-
-1. Push this repository to GitHub (`FaizanRayeen/student-score-predictor`).
-2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Click **New app**, select repository `FaizanRayeen/student-score-predictor`, branch `main`, and set **Main file path** to `app.py`.
-4. Click **Deploy** — Streamlit Cloud installs `requirements.txt` and serves the app directly using `Model/student_score_pipeline.joblib`.
